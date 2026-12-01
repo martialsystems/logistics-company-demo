@@ -59,4 +59,11 @@ Every photograph on the Trestleworth Freight Co. demo site is a real photograph 
 - Source: [Pexels 11053644](https://www.pexels.com/photo/11053644/)
 - Licence: [Pexels License](https://www.pexels.com/license/)
 
-The company mark, typography, coverage map and page design are original to this concept site and are covered by the repository licence, not by the photograph licences above. The coverage map is a stylized graphic, not a licensed cartographic product.
+## Coverage map
+
+- File: `src/_map.svg`, built by `tools/make_map.mjs`
+- Geography: [Natural Earth](https://www.naturalearthdata.com/) 1:110m Admin 0 countries and Admin 1 states and provinces
+- Licence: public domain ([Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/))
+- Projection: Albers, precomputed to SVG. No map library is shipped to the browser.
+
+The company mark, typography and page design are original to this concept site and are covered by the repository licence, not by the photograph or map data licences above.
