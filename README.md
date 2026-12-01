@@ -1,27 +1,29 @@
 # Trestleworth Freight Co.: website concept
 
-A website concept for a regional, family-owned freight carrier. It puts the phone number and a quote request first, then the work the company actually does: LTL, truckload, warehousing in Fairholt, and drayage from the Chicago-area rail ramps.
-
-Trestleworth Freight Co. and Fairholt, Illinois are fictional, used as a public portfolio piece. The address, phone number, terminals, rates, job postings and tracking results are made up.
+A website concept for a North American freight carrier: truckload, LTL, intermodal, drayage, and warehousing. The company, towns, terminals, figures, news items, jobs, quotes and tracking results are fictional.
 
 **Live demo:** https://martialsystems.github.io/logistics-company-demo/
 
+This is a public portfolio piece. It is not a live carrier and it is not listed as a client site on Martial Web Studios.
+
 ## What's on the site
 
-- Home: services, a terminal list, a sample shipment tracker, a short company history, hiring, and contact hours
-- Quote page: a request form that checks its fields and confirms the request. In the demo it sends nothing.
-- Photo credits for every photograph
-- Sticky call and quote bar on small screens, and a demo notice at the top of every page
+- Home: a full-bleed photographic hero, sample company figures, solution tiles, a coverage map, a demo shipment tracker, and a news grid
+- Solutions, with subpages for truckload and LTL, intermodal and drayage, and warehousing
+- Industries, network and terminals, sustainability, newsroom, careers, about and contact, a quote request, and photo credits
+- The quote form and tracker stay in the browser. They do not send data or look up a real shipment. Try sample PRO TW-482916 on the tracker.
+
+A short demo notice sits in the top bar and again in the footer.
 
 ## Photos
 
-The photographs are real stock and documentary photos, not machine-generated images. They are resized, converted to AVIF and WebP, and served from this repository. Sources and licences are in [CREDITS.md](CREDITS.md).
+The photographs are real stock and documentary photos, not machine-generated images. They are cropped, resized, converted to AVIF and WebP, and served from this repository. Sources and licences are in [CREDITS.md](CREDITS.md) and on the [credits page](https://martialsystems.github.io/logistics-company-demo/credits.html).
 
 ## Tech
 
 - Static HTML with inline CSS and system fonts, no framework and no tracking
+- A mega-menu on wide screens and a drawer menu on small ones
 - WCAG AA contrast, a skip link, large tap targets, keyboard focus styles, and reduced motion when the visitor asks for it
-- The [Martial Systems chat widget](https://github.com/martialsystems/chat-widget) in canned demo mode, with the bubble lifted above the sticky bar on phones
 
 ## License
 
