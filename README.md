@@ -4,7 +4,7 @@ A website concept for a North American freight carrier: truckload, LTL, intermod
 
 **Live demo:** https://martialsystems.github.io/logistics-company-demo/
 
-This is a public portfolio piece. It is not a live carrier and it is not listed as a client site on Martial Web Studios.
+This is a public portfolio piece. It is not a live carrier and it is not listed as a client site on [Martial Systems](https://martialsys.net/).
 
 ## What's on the site
 
@@ -27,4 +27,4 @@ The photographs are real stock and documentary photos, not machine-generated ima
 
 ## License
 
-Copyright (c) 2026 Martial Systems LLC. All rights reserved. See [LICENSE](LICENSE). Concept by Martial Web Studios. Photographs remain under their original licences; see [CREDITS.md](CREDITS.md).
+Copyright (c) 2026 Martial Systems LLC. All rights reserved. See [LICENSE](LICENSE). Concept by [Martial Systems](https://martialsys.net/). Photographs remain under their original licences; see [CREDITS.md](CREDITS.md).
